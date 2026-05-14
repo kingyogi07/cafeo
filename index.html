@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAARAALAN CAFE | Premium Dining Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Parallax Background Elements -->
+    <div class="parallax-bg" id="parallax-bg">
+        <div class="parallax-item" data-speed="0.02"><img src="assets/burger.png" alt="Burger"></div>
+        <div class="parallax-item" data-speed="-0.03"><img src="assets/coffee.png" alt="Coffee"></div>
+        <div class="parallax-item" data-speed="0.04"><img src="assets/juice.png" alt="Juice"></div>
+        <div class="parallax-item" data-speed="-0.02"><img src="assets/fries.png" alt="Fries"></div>
+    </div>
+
+    <header>
+        <nav class="container">
+            <div class="logo">KAARAALAN <span>CAFE</span></div>
+            <ul class="nav-links">
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#branches">Branches</a></li>
+                <li><a href="cafe_system/index.html" class="login-nav-link">Login</a></li>
+            </ul>
+            <div class="cart-icon" id="cart-btn">
+                <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M17,18A2,2 0 0,1 19,20A2,2 0 0,1 17,22C15.89,22 15,21.1 15,20C15,18.89 15.89,18 17,18M1,2H4.27L5.21,4H20A1,1 0 0,1 21,5C21,5.17 20.95,5.34 20.88,5.5L17.3,11.97C16.96,12.58 16.3,13 15.55,13H8.1L7.2,14.63L7.17,14.75A0.25,0.25 0 0,0 7.42,15H19V17H7A2,2 0 0,1 5,15C5,14.65 5.07,14.31 5.24,14L6.6,11.59L3,4H1V2M7,18A2,2 0 0,1 9,20A2,2 0 0,1 7,22C5.89,22 5,21.1 5,20C5,18.89 5.89,18 7,18M16,11L18.78,6H6.14L8.5,11H16Z" /></svg>
+                <span class="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1 class="reveal-text">Savor the <br><span>Exceptional</span></h1>
+                <p class="hero-subtitle">Premium flavors, artistic compositions, and an unforgettable vibe.</p>
+                <div class="cta-group">
+                    <a href="#menu" class="btn primary-btn">Explore Menu</a>
+                    <a href="cafe_system/index.html" class="btn secondary-btn">Login / Register</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="branches" class="branches">
+            <div class="container">
+                <h2 class="section-title">Our Branches</h2>
+                <div class="branch-grid">
+                    <div class="branch-card">
+                        <h3>Main Road Outlet</h3>
+                        <p>No. 7/151/C, Kangayam Main Road, Valipanankadu, Muthur, Tirupur - 638105</p>
+                        <a href="https://maps.google.com/?q=KAARAALAN+CAFE+Kangayam+Main+Road+Muthur" target="_blank" class="map-link">View on Google Maps</a>
+                    </div>
+                    <div class="branch-card">
+                        <h3>Erode Road Outlet</h3>
+                        <p>No. 93/11, Street No. 1, Erode Road West, Opp. Vivekananda School, Muthur - 638105</p>
+                        <a href="https://maps.google.com/?q=KAARAALAN+CAFE+Erode+Road+Muthur" target="_blank" class="map-link">View on Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2 class="section-title">Crafted Menu</h2>
+                <div class="category-tabs" id="category-tabs">
+                    <!-- Categories will be injected here -->
+                </div>
+                <div class="menu-grid" id="menu-grid">
+                    <!-- Menu items will be injected here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">KAARAALAN <span>CAFE</span></div>
+                <div class="footer-links" style="margin: 20px 0; display: flex; gap: 30px; justify-content: center;">
+                    <a href="#menu" style="color: var(--text-dim); text-decoration: none;">Menu</a>
+                    <a href="#branches" style="color: var(--text-dim); text-decoration: none;">Branches</a>
+                    <a href="cafe_system/index.html" style="color: var(--primary); text-decoration: none; font-weight: 700;">Manager Portal</a>
+                </div>
+                <p>© 2026 KAARAALAN CAFE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">Total: ₹<span id="total-price">0</span></div>
+            <button class="btn checkout-btn" onclick="openCheckout()">Checkout Now</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Checkout Details</h2>
+                <button class="close-modal" onclick="closeCheckout()">&times;</button>
+            </div>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label for="cust-name">Customer Name</label>
+                    <input type="text" id="cust-name" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="cust-mobile">Mobile Number</label>
+                    <input type="tel" id="cust-mobile" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                </div>
+                <div class="form-group">
+                    <label for="cust-address">Delivery Address</label>
+                    <textarea id="cust-address" required placeholder="Full delivery address"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="branch-select">Select Branch</label>
+                    <select id="branch-select" required>
+                        <option value="">Select a branch</option>
+                        <option value="1">Main Road Outlet</option>
+                        <option value="2">Erode Road Outlet</option>
+                    </select>
+                </div>
+                <div class="order-summary-mini">
+                    <p>Total Items: <span id="summary-count">0</span></p>
+                    <p>Amount to Pay: ₹<span id="summary-total">0</span></p>
+                </div>
+                <button type="submit" class="btn primary-btn place-order-btn">Place Order</button>
+            </form>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
